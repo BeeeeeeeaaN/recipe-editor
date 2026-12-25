@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0 (2026-12-26)
+
+- Added: KubeJS export. The KubeJS button on the Datapacks & profiles screen saves all current edits (added, changed and disabled recipes) as one server script, `config/recipeeditor/exports/recipeeditor-kubejs-<time>.js`.
+- To use the script, copy it into `kubejs/server_scripts` and run `/reload`. KubeJS is not needed to export, and it is not a dependency.
+- Edits that cannot be moved to KubeJS are listed with the reason, on the result screen and at the top of the file.
+
 ## 1.7.6 (2026-12-13)
 
 - First public release.
